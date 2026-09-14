@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<keyboard-layout name="symbols">
+    <row keys="[,],{,},#,%,^,*,+,=" />
+    <row keys="_,\,|,~,&lt;,&gt;,$,`" />
+    <row keys="number,.,,,?,!,;,backspace" />
+    <row keys="letters,language,space,enter,scan,settings" />
+</keyboard-layout>

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<keyboard name="smart_scan_ime" defaultLayout="@xml/qwerty" numberLayout="@xml/number" symbolsLayout="@xml/symbols" scanAction="commitText" />

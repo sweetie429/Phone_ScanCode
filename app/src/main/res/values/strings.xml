@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartScan IME</string>
+    <string name="ime_name">SmartScan IME</string>
+    <string name="subtype_english">SmartScan Keyboard</string>
+
+    <string name="action_scan">扫码</string>
+    <string name="action_settings">设置</string>
+    <string name="action_backspace">删除</string>
+    <string name="action_keyboard_height">键盘高度</string>
+    <string name="action_chinese_toggle">中英文切换</string>
+    <string name="action_history">历史记录</string>
+
+    <string name="enable_ime">启用输入法</string>
+    <string name="pick_ime">选择输入法</string>
+    <string name="open_settings">设置</string>
+    <string name="open_history">历史记录</string>
+    <string name="main_title">SmartScan IME</string>
+
+    <string name="settings_title">设置</string>
+    <string name="scan_behavior">扫码行为</string>
+    <string name="input_processing">输入处理</string>
+    <string name="data_and_theme">数据与外观</string>
+    <string name="auto_enter">Auto Enter</string>
+    <string name="auto_tab">Auto Tab</string>
+    <string name="continuous_scan">Continuous Scan</string>
+    <string name="beep">Beep</string>
+    <string name="vibrate">Vibrate</string>
+    <string name="auto_close_scanner">Auto Close Scanner</string>
+    <string name="keep_camera_alive">Keep Camera Alive</string>
+    <string name="trim_space">Trim Space</string>
+    <string name="uppercase">Uppercase</string>
+    <string name="lowercase">Lowercase</string>
+    <string name="regex_replace">Regex Replace</string>
+    <string name="duplicate_filter">Duplicate Filter</string>
+    <string name="prefix">Prefix</string>
+    <string name="suffix">Suffix</string>
+    <string name="regex_pattern">Regex Pattern</string>
+    <string name="regex_replacement">Replacement</string>
+    <string name="scan_delay">Scan Delay (ms)</string>
+    <string name="history_limit">History Limit</string>
+    <string name="min_length">Min Length</string>
+    <string name="max_length">Max Length</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="dark_system">System</string>
+    <string name="dark_light">Light</string>
+    <string name="dark_dark">Dark</string>
+
+    <string name="scan_status_ready">对准条码或二维码</string>
+    <string name="scan_status_success">%1$s 已识别，累计 %2$d 次</string>
+    <string name="scan_status_single_done">%1$s 已识别</string>
+    <string name="camera_permission_denied">相机权限未授权</string>
+    <string name="open_system_settings">系统设置</string>
+
+    <string name="history_title">历史记录</string>
+    <string name="search_history">搜索</string>
+    <string name="history_meta">%1$s · %2$s</string>
+    <string name="empty_history">暂无记录</string>
+    <string name="export_csv">导出 CSV</string>
+    <string name="export_complete">CSV 已导出</string>
+    <string name="clear_history">清空历史</string>
+    <string name="clear_history_message">确认删除全部扫码历史？</string>
+    <string name="clear">清空</string>
+    <string name="delete">删除</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<keyboard-layout name="qwerty">
+    <row keys="q,w,e,r,t,y,u,i,o,p" />
+    <row keys="a,s,d,f,g,h,j,k,l" />
+    <row keys="shift,z,x,c,v,b,n,m,backspace" />
+    <row keys="number,language,space,enter,scan,settings" />
+</keyboard-layout>

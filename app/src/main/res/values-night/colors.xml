@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#5EEAD4</color>
+    <color name="on_primary">#003734</color>
+    <color name="primary_container">#0F766E</color>
+    <color name="on_primary_container">#D6FFFA</color>
+    <color name="secondary">#B9C8C3</color>
+    <color name="on_secondary">#263330</color>
+    <color name="surface">#111816</color>
+    <color name="on_surface">#E3EDEA</color>
+    <color name="surface_variant">#3F4946</color>
+    <color name="outline">#899793</color>
+    <color name="keyboard_background">#171F1D</color>
+    <color name="keyboard_key_background">#26302D</color>
+    <color name="keyboard_key_foreground">#E7F1EE</color>
+    <color name="keyboard_action_background">#33423F</color>
+    <color name="keyboard_scan_background">#5EEAD4</color>
+    <color name="keyboard_scan_foreground">#003734</color>
+    <color name="scanner_frame">#5EEAD4</color>
+    <color name="scanner_line">#FFFFFF</color>
+    <color name="launcher_background">#0F766E</color>
+</resources>

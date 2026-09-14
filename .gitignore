@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+build/
+local.properties
+*.iml
+app/build/
+# Local/generated metadata and packaged APK outputs
+.kotlin/
+dist/
+.agents/
+.codex/
